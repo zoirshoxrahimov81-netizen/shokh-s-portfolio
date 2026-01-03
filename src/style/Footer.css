@@ -1,0 +1,171 @@
+.footer {
+  margin-top: 120px;
+  padding: 80px 20px 40px;
+  background: radial-gradient(circle at bottom, #0f2027, #000 70%);
+}
+
+.footer-glass {
+  max-width: 1200px;
+  margin: auto;
+  padding: 60px 40px;
+  border-radius: 35px;
+  text-align: center;
+  background: linear-gradient(
+    135deg,
+    rgba(255,255,255,0.12),
+    rgba(255,255,255,0.03)
+  );
+  backdrop-filter: blur(25px);
+  border: 1px solid rgba(255,255,255,0.15);
+  box-shadow:
+    0 40px 100px rgba(0,0,0,0.9),
+    0 0 40px rgba(0,198,255,0.15);
+}
+
+/* LOGO */
+.footer-logo {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, #00c6ff, #7f00ff, #00ffcc);
+  background-size: 300%;
+  -webkit-text-fill-color: transparent;
+  animation: footerGlow 6s linear infinite;
+}
+
+/* TEXT */
+.footer-text {
+  max-width: 600px;
+  margin: 0 auto 35px;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #dcdcdc;
+}
+
+/* LINKS */
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.footer-links a {
+  position: relative;
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.05rem;
+  letter-spacing: 1px;
+  padding-bottom: 5px;
+  transition: color 0.4s ease;
+}
+
+.footer-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #00c6ff, #7f00ff);
+  transition: width 0.4s ease;
+}
+
+.footer-links a:hover {
+  color: #00c6ff;
+}
+
+.footer-links a:hover::after {
+  width: 100%;
+}
+
+/* BOTTOM */
+.footer-bottom {
+  font-size: 0.9rem;
+  color: #aaa;
+  border-top: 1px solid rgba(255,255,255,0.15);
+  padding-top: 20px;
+}
+
+/* ANIMATION */
+@keyframes footerGlow {
+  0% { background-position: 0%; }
+  100% { background-position: 300%; }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .footer-glass {
+    padding: 40px 25px;
+  }
+
+  .footer-logo {
+    font-size: 2.2rem;
+  }
+
+  .footer-links {
+    gap: 20px;
+  }
+}
+/* ===== SOCIAL ICONS ===== */
+.footer-socials {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 35px 0 45px;
+}
+
+.footer-socials a {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  color: #fff;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+  box-shadow:
+    0 15px 30px rgba(0,0,0,0.6);
+  transition: all 0.5s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* GLOW EFFECT */
+.footer-socials a::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, transparent, rgba(255,255,255,0.4), transparent);
+  opacity: 0;
+  transition: 0.5s;
+}
+
+.footer-socials a:hover::before {
+  opacity: 1;
+}
+
+/* HOVER COLORS */
+.footer-socials a:hover {
+  transform: translateY(-8px) scale(1.15);
+}
+
+/* INSTAGRAM */
+.footer-socials a:nth-child(1):hover {
+  background: radial-gradient(circle at top, #ff006a, #ff8c00);
+  box-shadow: 0 0 40px rgba(255, 0, 106, 0.8);
+}
+
+/* TELEGRAM */
+.footer-socials a:nth-child(2):hover {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  box-shadow: 0 0 40px rgba(0, 198, 255, 0.8);
+}
+
+/* GITHUB */
+.footer-socials a:nth-child(3):hover {
+  background: linear-gradient(135deg, #333, #000);
+  box-shadow: 0 0 40px rgba(255,255,255,0.4);
+}

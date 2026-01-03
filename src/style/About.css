@@ -1,0 +1,162 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at top, #0f2027, #000 70%);
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* ===== ABOUT CARD ===== */
+.bout {
+  max-width: 1000px;
+  margin: 120px auto 80px;
+  padding: 60px;
+  border-radius: 35px;
+  background: linear-gradient(
+    135deg,
+    rgba(255,255,255,0.14),
+    rgba(255,255,255,0.03)
+  );
+  backdrop-filter: blur(25px);
+  border: 1px solid rgba(255,255,255,0.15);
+  box-shadow:
+    0 40px 80px rgba(0,0,0,0.8),
+    inset 0 0 40px rgba(255,255,255,0.05);
+  text-align: center;
+  animation: aboutFade 1.2s ease forwards;
+}
+
+.bout h1 {
+  font-size: 4rem;
+  margin-bottom: 30px;
+  background: linear-gradient(90deg, #00c6ff, #7f00ff, #00ffcc);
+  background-size: 400%;
+  -webkit-text-fill-color: transparent;
+  animation: textFlow 6s linear infinite;
+}
+
+.bout p {
+  font-size: 1.2rem;
+  line-height: 2.1;
+  color: #e5e5e5;
+}
+
+/* ===== SECTION TITLES ===== */
+.section-title {
+  text-align: center;
+  font-size: 3.2rem;
+  margin: 100px 0 50px;
+  background: linear-gradient(90deg, #00c6ff, #9b5cff);
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 2px;
+}
+
+/* ===== IMAGES GRID ===== */
+.myImages {
+  max-width: 1400px;
+  margin: 0 auto 120px;
+  padding: 0 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 35px;
+  perspective: 1400px;
+}
+
+.myImages img {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 30px;
+  filter: brightness(0.8) saturate(1.1);
+  box-shadow:
+    0 30px 60px rgba(0,0,0,0.7);
+  transition: all 0.6s cubic-bezier(.25,.8,.25,1);
+  position: relative;
+}
+
+/* IMAGE HOVER (CINEMATIC) */
+.myImages img:hover {
+  transform: rotateY(12deg) rotateX(8deg) scale(1.12);
+  filter: brightness(1.05);
+  box-shadow:
+    0 50px 120px rgba(0,0,0,0.9),
+    0 0 40px rgba(0,198,255,0.7);
+}
+
+/* ===== VIDEOS GRID ===== */
+.myVideos {
+  max-width: 1400px;
+  margin: 0 auto 150px;
+  padding: 0 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 40px;
+  perspective: 1500px;
+}
+
+.myVideos video {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 30px;
+  background: #000;
+  filter: brightness(0.85);
+  box-shadow:
+    0 30px 70px rgba(0,0,0,0.75);
+  transition: all 0.6s ease;
+}
+
+/* VIDEO HOVER */
+.myVideos video:hover {
+  transform: scale(1.15) rotateX(6deg);
+  filter: brightness(1.05);
+  box-shadow:
+    0 60px 140px rgba(0,0,0,0.9),
+    0 0 50px rgba(127,0,255,0.7);
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes aboutFade {
+  from {
+    opacity: 0;
+    transform: translateY(50px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes textFlow {
+  0% { background-position: 0%; }
+  100% { background-position: 400%; }
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+  .bout {
+    padding: 35px;
+    margin: 60px 15px;
+  }
+
+  .bout h1 {
+    font-size: 2.6rem;
+  }
+
+  .section-title {
+    font-size: 2.3rem;
+  }
+
+  .myImages img,
+  .myVideos video {
+    height: 220px;
+    transform: none !important;
+  }
+}
